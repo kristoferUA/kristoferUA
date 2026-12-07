@@ -101,9 +101,11 @@ Sikorsky CTF 2026 • July 11-12, 2026
 
 <br>
 
-### 🥈 PET PROJECTS IN CYBERSECURITY
+### 🥈 PET PROJECTS IN CYBERSECURITY 2026
 
-**2nd Place**
+**2nd Place • NKS Project**
+
+December 5, 2026
 
 [View certificate](https://drive.google.com/file/d/1SvzZSzPyFYfDghUmX6Fx1BLOttu4SxPr/view?usp=sharing)
 
