@@ -99,6 +99,14 @@ Sikorsky CTF 2026 • July 11-12, 2026
 
 [ICOA 2026](https://icoa2026.au/) • [KPI coverage](https://kpi.ua/en/2026-ICOA)
 
+<br>
+
+### 🥈 PET PROJECTS IN CYBERSECURITY
+
+**2nd Place**
+
+[View certificate](https://drive.google.com/file/d/1SvzZSzPyFYfDghUmX6Fx1BLOttu4SxPr/view?usp=sharing)
+
 </div>
 
 ---
